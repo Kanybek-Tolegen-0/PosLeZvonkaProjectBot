@@ -1,5 +1,7 @@
 # После звонка
 
+[![Проверка](https://github.com/Kanybek-Tolegen-0/PosLeZvonkaProjectBot/actions/workflows/ci.yml/badge.svg)](https://github.com/Kanybek-Tolegen-0/PosLeZvonkaProjectBot/actions/workflows/ci.yml)
+
 Telegram-бот: короткий сценарий поддержки школьника после контрольной или оценки.
 Это прототип. Он не заменяет психолога.
 
